@@ -135,7 +135,7 @@ export const TESTIMONIALS: School[] = [
 
 My role focuses a great deal on efficiencies and enhancements, and I couldn't do that without ReWorkflow's help. We have a fairly advanced and well-developed instance and I have to give ReWorkflow great credit in getting us to where we are today. I could not have learned as much personally as I’ve learned over the years without them there for the journey.`,
             person: 'Nicole Siniscalchi',
-            title: 'Director of Operations & Strategic Planning, Office of Admission'
+            title: 'Senior Director, Admission Operations & Enrollment Communications'
         }
     },
 
